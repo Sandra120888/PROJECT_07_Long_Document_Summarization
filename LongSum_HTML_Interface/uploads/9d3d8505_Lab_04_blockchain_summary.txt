@@ -1,0 +1,3 @@
+Here is a merged summary of the partial summaries:
+
+The laboratory introduces students to the development, deployment, and interaction with Ethereum smart contracts using MetaMask, Ganache, and Truffle. Students create a simple Counter smart contract using Solidity and deploy it to Ganache. The laboratory covers the installation of required tools, creating a Truffle project, writing a smart contract, compiling and deploying the contract, and interacting with the deployed contract using the Truffle Console. The passage describes the process of incrementing a counter three times and reading the counter value after each operation, requiring a total of 4 state-changing transactions: 1 deployment transaction and 3 increment() transactions.

@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/longsum/__init__.py
+src/longsum/chunking.py
+src/longsum/cli.py
+src/longsum/evaluate.py
+src/longsum/metrics.py
+src/longsum/ollama_client.py
+src/longsum/pipeline.py
+src/longsum/prompts.py
+src/longsum/text_io.py
+src/longsum_project7.egg-info/PKG-INFO
+src/longsum_project7.egg-info/SOURCES.txt
+src/longsum_project7.egg-info/dependency_links.txt
+src/longsum_project7.egg-info/requires.txt
+src/longsum_project7.egg-info/top_level.txt
