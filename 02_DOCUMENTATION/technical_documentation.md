@@ -2,7 +2,7 @@
 
 University Ferhat Abbas Setif 1 | Project 7
 
-Section: [add] | Group: [add] | Members: [add names and IDs]
+
 
 ## System overview
 
